@@ -2,9 +2,9 @@
 <p align="center"><img src="https://avatars.githubusercontent.com/u/250516724?v=4" width="110" alt="Nivash GitHub avatar"/></p>
 
 <h1 align="center">Hi, I'm Nivash K 👋</h1>
-<p align="center"><b>Cyber Security Student | Web Developer | Tech Forge Team Leader</b></p>
+<p align="center"><b>Cyber Security Student | Web Designer | Tech Forge Team Leader</b></p>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Cyber+Security+Student;Web+Developer;Tech+Forge+Team+Leader" alt="Animated introduction"/></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=22&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Cyber+Security+Student;Web+Designer;Tech+Forge+Team+Leader" alt="Animated introduction"/></p>
 
 ## About Me
 - 🎓 B.E. CSE (Cyber Security), Rathinam Technical Campus
