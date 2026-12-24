@@ -1,3 +1,6 @@
+<p align="center"><img src="./assets/banner.svg" width="100%" alt="Nivash K profile banner"/></p>
+<p align="center"><img src="https://avatars.githubusercontent.com/u/250516724?v=4" width="110" alt="Nivash GitHub avatar"/></p>
+
 <h1 align="center">Hi, I'm Nivash K 👋</h1>
 <p align="center"><b>Cyber Security Student | Web Developer | Tech Forge Team Leader</b></p>
 
