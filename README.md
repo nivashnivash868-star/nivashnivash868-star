@@ -45,3 +45,23 @@
 
 ---
 <p align="center"><a href="https://github.com/nivashnivash868-star">Explore my GitHub profile</a></p>
+
+
+## Certifications & Learning
+
+| Certificate / Course | Issuer |
+|---|---|
+| Databricks Accredited Generative AI Fundamentals | Databricks Academy |
+| Claude Code in Action | Anthropic |
+| AI Agents and Workflows | OpenAI Academy |
+| Business Analytics with Excel | Simplilearn & Microsoft |
+| Career Essentials in Cybersecurity | Microsoft & LinkedIn |
+| Certified Ethical Hacker (CEH) Fundamentals | EC-Council & LinkedIn Learning |
+| Security Monitoring & SIEM Fundamentals | Cybersecurity Labs Powered by Hack The Box |
+| Learning Cyber Incident Response and Digital Forensics | LinkedIn Learning |
+| CompTIA Security+ (SY0-701) Cert Prep | Infosec |
+| Google AI Professional Certificate | Google |
+| Python Essentials 1 | Cisco Networking Academy & OpenEDG Python Institute |
+| Viksit Bharat Young Leaders Dialogue (VBYLD) | Ministry of Youth Affairs / National Initiative |
+
+[View my portfolio and certificate gallery](https://my-portfolio-fkmb.vercel.app/#certifications)
